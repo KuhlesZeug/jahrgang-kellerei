@@ -216,3 +216,6 @@ h2{font:500 clamp(34px,4.2vw,56px)/1.08 'Bodoni Moda',Georgia,serif;margin:0 0 2
 .intern .neu input:focus,.intern .neu textarea:focus{outline:2px solid var(--rot);outline-offset:1px}
 .intern .neu button{font:500 13px/1 'Bodoni Moda',Georgia,serif;letter-spacing:.2em;text-transform:uppercase;padding:15px 28px;background:var(--rot);color:var(--weiss);border:0;cursor:pointer}
 .intern .neu-h{font-size:15px;color:var(--grau);margin:12px 0 0}.intern .neu-ok{font-size:17px;color:var(--rot);margin:8px 0 0}
+
+.fico{display:inline-flex;align-items:center;gap:8px}.fico svg{flex:none;opacity:.85}
+.medpart{display:flex;align-items:center;gap:12px;margin:26px 0 0;font-style:italic;font-size:14px;opacity:.85}.fuss .medpart a{display:inline-flex;color:inherit;border:0;text-decoration:none;background:none;padding:0}.medpart svg{display:block}
